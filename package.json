@@ -1,0 +1,31 @@
+{
+  "name": "yeonnam_server",
+  "version": "1.0.0",
+  "description": "익스프레스로 만드는 연남생활 서버",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiebeChaejun/yeonnam_life_server.git"
+  },
+  "author": "Leechaejun",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/LiebeChaejun/yeonnam_life_server/issues"
+  },
+  "homepage": "https://github.com/LiebeChaejun/yeonnam_life_server#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1",
+    "mysql2": "^3.22.0",
+    "nunjucks": "^3.2.4",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5"
+  }
+}
